@@ -24,11 +24,11 @@
                         double teglene = int.Parse(Console.ReadLine());
                         if (teglene > balance)
                         {
-                            Console.WriteLine("Nevalidna suma v smetkata");
+                            Console.WriteLine("Nevalidna suma v smetkata!");
                         }
                         else if (teglene <= 0)
                         {
-                            Console.WriteLine("Nevalidna suma za teglene");
+                            Console.WriteLine("Nevalidna suma za teglene!");
                         }
                         else
                         {
@@ -39,11 +39,11 @@
                         break;
 
                     case 2:
-                        Console.WriteLine("Vuvedi suma za deposit:");
+                        Console.WriteLine("Vuvedi suma za deposit: ");
                         double deposit = int.Parse(Console.ReadLine());
                         if (deposit <= 0)
                         {
-                            Console.WriteLine("Nevalidna suma za deposit");
+                            Console.WriteLine("Nevalidna suma za deposit!");
                         }
                         else
                         {
@@ -58,11 +58,11 @@
                         break;
 
                     case 4:
-                        Console.WriteLine("Izhod");
+                        Console.WriteLine("Izhod.");
                         break;
 
                     default:
-                        Console.WriteLine("Nevalidna opciq");
+                        Console.WriteLine("Nevalidna opciq!");
                         break;
                 }
             }
